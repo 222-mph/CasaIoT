@@ -4,10 +4,10 @@
 #include <ESP32Servo.h>
 
 // ==================== CONFIGURACIÓN ====================
-#define WIFI_SSID "Megacable_2.4G_1840"
-#define WIFI_PASSWORD "gtG3YKu6"
-#define FIREBASE_HOST "casaiot-b87fa-default-rtdb.firebaseio.com"
-#define FIREBASE_AUTH "AIzaSyCAWWrdm9LyAYROa3Ll7dSCZrJBVGpo-gY"
+#define WIFI_SSID "XXXXXX"
+#define WIFI_PASSWORD "XXXXX"
+#define FIREBASE_HOST "XXXXXX"
+#define FIREBASE_AUTH "XXXXXX"
 
 FirebaseData fbdo;
 FirebaseData firebaseData;
